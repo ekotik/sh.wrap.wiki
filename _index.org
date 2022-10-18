@@ -1,0 +1,41 @@
+#+begin_export markdown
+---
+title: "sh.wrap wiki"
+date: <2022-10-22 Sat>
+weight: 1
+url: /sh.wrap/wiki/
+headless: true
+---
+#+end_export
+
+* Utility                                                          :noexport:
+  :PROPERTIES:
+  :header-args: :results none
+  :END:
+
+#+name: startup
+#+begin_src elisp
+(require 'ox-publish)
+
+(setq org-publish-project-alist
+      '(("sh.wrap wiki"
+         :base-directory "./"
+         :base-extension "org"
+         :publishing-directory "./public/"
+         :recursive t
+         :publishing-function org-md-publish-to-md
+         :auto-sitemap nil
+         :with-toc nil
+         :with-creator nil)
+        ("static"
+         :base-directory "./static/"
+         :base-extension "png\\|jpg"
+         :publishing-directory "./public/static/"
+         :recursive t
+         :publishing-function org-publish-attachment)
+        ("all" :components ("sh.wrap wiki" "static"))))
+#+end_src
+
+# Local Variables:
+# eval: (progn (org-babel-goto-named-src-block "startup") (org-babel-execute-src-block))
+# End:
