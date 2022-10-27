@@ -1,12 +1,20 @@
 #+begin_export markdown
 ---
 title: "sh.wrap wiki"
-date: <2022-10-22 Sat>
+date: 2022-10-26T04:19:47+03:00
 weight: 1
-url: /sh.wrap/wiki/
-headless: true
+url: /wiki/
+menu: {main: {name: "Wiki", weight: 40 }}
 ---
 #+end_export
+
+* sh.wrap wiki                                                       :ignore:
+
+The knowledge wiki for sh.wrap users and developers.
+
+** WIP articles, drafts and notes
+
+[[file:./drafts/docs/documentation-system.org][Notes for documentation system]]
 
 * Utility                                                          :noexport:
   :PROPERTIES:
@@ -18,7 +26,7 @@ headless: true
 (require 'ox-publish)
 
 (setq org-publish-project-alist
-      '(("sh.wrap wiki"
+      '(("sh.wrap: wiki"
          :base-directory "./"
          :base-extension "org"
          :publishing-directory "./public/"
@@ -33,7 +41,7 @@ headless: true
          :publishing-directory "./public/static/"
          :recursive t
          :publishing-function org-publish-attachment)
-        ("all" :components ("sh.wrap wiki" "static"))))
+        ("sh.wrap: all" :components ("sh.wrap: wiki" "static"))))
 #+end_src
 
 # Local Variables:

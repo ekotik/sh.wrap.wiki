@@ -1,10 +1,10 @@
  #+begin_export markdown
 ---
 title: "Notes for documentation system"
-date: <2022-10-23 Sun>
+date: 2022-10-26T04:23:39+03:00
 aliases:
-  - /sh.wrap/wiki/drafts/docs/documentation-system.md
-url: /sh.wrap/wiki/drafts/docs/documentation-system.html
+  - /wiki/drafts/docs/documentation-system.md
+url: /wiki/drafts/docs/documentation-system.html
 ---
 #+end_export
 
