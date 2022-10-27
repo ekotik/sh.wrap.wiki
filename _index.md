@@ -3,7 +3,7 @@ title: "sh.wrap wiki"
 date: 2022-10-26T04:19:47+03:00
 weight: 1
 url: /wiki/
-headless: true
+menu: {main: {name: "Wiki", weight: 40 }}
 ---
 
 The knowledge wiki for sh.wrap users and developers.
